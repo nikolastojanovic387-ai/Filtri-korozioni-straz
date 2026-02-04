@@ -1,0 +1,600 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <title>ФИЛЬТРЫ ДЛЯ ТРУБЫ 219мм - ТЕХНИЧЕСКОЕ ЗАДАНИЕ</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 20px;
+            background: #f0f0f0;
+        }
+        .header {
+            background: linear-gradient(135deg, #2c3e50, #4a6491);
+            color: white;
+            padding: 20px;
+            text-align: center;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+        }
+        .filters {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 20px;
+            justify-content: center;
+        }
+        .filter {
+            background: white;
+            border-radius: 10px;
+            padding: 20px;
+            width: 350px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+            transition: transform 0.3s ease;
+        }
+        .filter:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 20px rgba(0,0,0,0.15);
+        }
+        .filter-title {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            padding: 15px;
+            text-align: center;
+            border-radius: 8px;
+            margin-bottom: 15px;
+        }
+        .specs {
+            margin: 15px 0;
+            padding: 15px;
+            background: #f8f9fa;
+            border-radius: 8px;
+            border-left: 4px solid #3498db;
+        }
+        .spec-row {
+            display: flex;
+            justify-content: space-between;
+            margin: 8px 0;
+            padding: 8px;
+            background: white;
+            border-radius: 4px;
+            border: 1px solid #e9ecef;
+        }
+        .spec-label {
+            font-weight: bold;
+            color: #2c3e50;
+        }
+        .spec-value {
+            color: #e74c3c;
+            font-weight: bold;
+            font-size: 1.1em;
+        }
+        svg {
+            border: 2px solid #ddd;
+            background: white;
+            border-radius: 8px;
+            margin-top: 15px;
+            box-shadow: inset 0 0 10px rgba(0,0,0,0.05);
+        }
+        .instructions {
+            background: white;
+            padding: 30px;
+            border-radius: 10px;
+            margin-top: 40px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+            box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+        }
+        .step {
+            margin: 15px 0;
+            padding: 15px;
+            border-left: 5px solid #3498db;
+            background: linear-gradient(to right, #f8f9fa, #e9ecef);
+            border-radius: 5px;
+        }
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 25px 0;
+            box-shadow: 0 0 10px rgba(0,0,0,0.05);
+        }
+        th, td {
+            border: 1px solid #ddd;
+            padding: 12px;
+            text-align: center;
+        }
+        th {
+            background: linear-gradient(135deg, #3498db, #2980b9);
+            color: white;
+            font-weight: bold;
+        }
+        tr:nth-child(even) {
+            background-color: #f8f9fa;
+        }
+        .legend {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            margin-top: 15px;
+            justify-content: center;
+        }
+        .legend-item {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 12px;
+            padding: 5px 10px;
+            background: #f8f9fa;
+            border-radius: 4px;
+            border: 1px solid #ddd;
+        }
+        .legend-color {
+            width: 15px;
+            height: 15px;
+            border-radius: 50%;
+            border: 1px solid #333;
+        }
+        .filter-number {
+            display: inline-block;
+            width: 30px;
+            height: 30px;
+            background: #e74c3c;
+            color: white;
+            border-radius: 50%;
+            text-align: center;
+            line-height: 30px;
+            font-weight: bold;
+            margin-right: 10px;
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>ТЕХНИЧЕСКОЕ ЗАДАНИЕ: ФИЛЬТРЫ ДЛЯ ТРУБЫ Ø219мм</h1>
+        <p style="opacity: 0.9;">Все расчеты выполнены относительно эффективной зоны Ø179мм</p>
+        <p style="font-size: 0.9em; margin-top: 10px;">Отверстия не касаются друг друга. 20мм от края - зона крепления.</p>
+    </div>
+    
+    <div class="filters">
+        <!-- Фильтр 1 -->
+        <div class="filter">
+            <div class="filter-title">
+                <span class="filter-number">1</span>
+                <h3>ФИЛЬТР 1 - 10% ПОКРЫТИЯ</h3>
+            </div>
+            <div class="specs">
+                <div class="spec-row">
+                    <span class="spec-label">Диаметр отверстий:</span>
+                    <span class="spec-value">12 мм</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Количество отверстий:</span>
+                    <span class="spec-value">22</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Количество колец:</span>
+                    <span class="spec-value">2 кольца</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Радиусы колец:</span>
+                    <span class="spec-value">25 мм, 55 мм</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Открытая площадь:</span>
+                    <span class="spec-value">2,488 мм² (9.9%)</span>
+                </div>
+            </div>
+            <svg id="svg1" width="310" height="310"></svg>
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #3498db;"></div>
+                    <span>Кольцо 1: 8 отв. на Ø50мм</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #2ecc71;"></div>
+                    <span>Кольцо 2: 14 отв. на Ø110мм</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Фильтр 2 -->
+        <div class="filter">
+            <div class="filter-title">
+                <span class="filter-number">2</span>
+                <h3>ФИЛЬТР 2 - 15% ПОКРЫТИЯ</h3>
+            </div>
+            <div class="specs">
+                <div class="spec-row">
+                    <span class="spec-label">Диаметр отверстий:</span>
+                    <span class="spec-value">14 мм</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Количество отверстий:</span>
+                    <span class="spec-value">25</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Количество колец:</span>
+                    <span class="spec-value">3 кольца</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Радиусы колец:</span>
+                    <span class="spec-value">20 мм, 40 мм, 65 мм</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Открытая площадь:</span>
+                    <span class="spec-value">3,850 мм² (15.3%)</span>
+                </div>
+            </div>
+            <svg id="svg2" width="310" height="310"></svg>
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #3498db;"></div>
+                    <span>Кольцо 1: 6 отв. на Ø40мм</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #2ecc71;"></div>
+                    <span>Кольцо 2: 9 отв. на Ø80мм</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #e74c3c;"></div>
+                    <span>Кольцо 3: 10 отв. на Ø130мм</span>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Фильтр 3 -->
+        <div class="filter">
+            <div class="filter-title">
+                <span class="filter-number">3</span>
+                <h3>ФИЛЬТР 3 - 20% ПОКРЫТИЯ</h3>
+            </div>
+            <div class="specs">
+                <div class="spec-row">
+                    <span class="spec-label">Диаметр отверстий:</span>
+                    <span class="spec-value">16 мм</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Количество отверстий:</span>
+                    <span class="spec-value">25</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Количество колец:</span>
+                    <span class="spec-value">3 кольца</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Радиусы колец:</span>
+                    <span class="spec-value">25 мм, 50 мм, 75 мм</span>
+                </div>
+                <div class="spec-row">
+                    <span class="spec-label">Открытая площадь:</span>
+                    <span class="spec-value">5,027 мм² (20.0%)</span>
+                </div>
+            </div>
+            <svg id="svg3" width="310" height="310"></svg>
+            <div class="legend">
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #3498db;"></div>
+                    <span>Кольцо 1: 6 отв. на Ø50мм</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #2ecc71;"></div>
+                    <span>Кольцо 2: 9 отв. на Ø100мм</span>
+                </div>
+                <div class="legend-item">
+                    <div class="legend-color" style="background: #e74c3c;"></div>
+                    <span>Кольцо 3: 10 отв. на Ø150мм</span>
+                </div>
+            </div>
+        </div>
+    </div>
+    
+    <div class="instructions">
+        <h2 style="text-align: center; color: #2c3e50; margin-bottom: 30px; border-bottom: 3px solid #3498db; padding-bottom: 10px;">
+            ИНСТРУКЦИЯ ДЛЯ ОПЕРАТОРА ЧПУ
+        </h2>
+        
+        <table>
+            <thead>
+                <tr>
+                    <th>Параметр</th>
+                    <th>Фильтр 1 (10%)</th>
+                    <th>Фильтр 2 (15%)</th>
+                    <th>Фильтр 3 (20%)</th>
+                </tr>
+            </thead>
+            <tbody>
+                <tr>
+                    <td><strong>Сверло</strong></td>
+                    <td>Ø12 мм</td>
+                    <td>Ø14 мм</td>
+                    <td>Ø16 мм</td>
+                </tr>
+                <tr>
+                    <td><strong>Количество отверстий</strong></td>
+                    <td>22</td>
+                    <td>25</td>
+                    <td>25</td>
+                </tr>
+                <tr>
+                    <td><strong>Расположение (диаметры колец)</strong></td>
+                    <td>50мм (8 отв.)<br>110мм (14 отв.)</td>
+                    <td>40мм (6 отв.)<br>80мм (9 отв.)<br>130мм (10 отв.)</td>
+                    <td>50мм (6 отв.)<br>100мм (9 отв.)<br>150мм (10 отв.)</td>
+                </tr>
+                <tr>
+                    <td><strong>Скорость шпинделя</strong></td>
+                    <td>660 об/мин</td>
+                    <td>570 об/мин</td>
+                    <td>500 об/мин</td>
+                </tr>
+                <tr>
+                    <td><strong>Подача</strong></td>
+                    <td>66 мм/мин</td>
+                    <td>57 мм/мин</td>
+                    <td>50 мм/мин</td>
+                </tr>
+                <tr>
+                    <td><strong>Программа ЧПУ</strong></td>
+                    <td>FILTER_10.nc</td>
+                    <td>FILTER_15.nc</td>
+                    <td>FILTER_20.nc</td>
+                </tr>
+            </tbody>
+        </table>
+        
+        <div class="step">
+            <h4>🔧 ШАГ 1: ПОДГОТОВКА МАТЕРИАЛА</h4>
+            <p>Материал: нержавеющая сталь AISI 304 толщиной 3 мм. Вырезать 3 диска диаметром 219 мм (±0.2 мм).</p>
+        </div>
+        
+        <div class="step">
+            <h4>⚙️ ШАГ 2: УСТАНОВКА ИНСТРУМЕНТА</h4>
+            <p>Установить соответствующие сверла согласно таблице. Нулевая точка - центр диска. Проверить биение сверла (не более 0.02 мм).</p>
+        </div>
+        
+        <div class="step">
+            <h4>🔄 ШАГ 3: ПРОЦЕСС СВЕРЛЕНИЯ</h4>
+            <p>Загрузить соответствующую программу ЧПУ. Использовать СОЖ для охлаждения. Сверлить отверстия в указанной последовательности.</p>
+        </div>
+        
+        <div class="step">
+            <h4>✅ ШАГ 4: КОНТРОЛЬ КАЧЕСТВА</h4>
+            <p>Проверить: все отверстия в пределах круга Ø179 мм, отверстия не касаются друг друга, соответствие количества и расположения отверстий.</p>
+        </div>
+        
+        <div class="step">
+            <h4>🏷️ ШАГ 5: МАРКИРОВКА И ОЧИСТКА</h4>
+            <p>Нанести лазерную маркировку: "ФИЛЬТР-10%", "ФИЛЬТР-15%", "ФИЛЬТР-20%". Удалить заусенцы, очистить от стружки.</p>
+        </div>
+        
+        <div style="background: linear-gradient(135deg, #fff3cd, #ffeaa7); padding: 20px; border-radius: 8px; margin-top: 30px; border-left: 5px solid #f39c12;">
+            <h4 style="color: #856404; margin-bottom: 10px;">⚠️ КРИТИЧЕСКИЕ ТРЕБОВАНИЯ:</h4>
+            <ul style="margin-left: 20px; color: #856404;">
+                <li>Все отверстия должны быть строго в пределах круга Ø179 мм</li>
+                <li>Отверстия не должны касаться друг друга (мин. зазор 1 мм)</li>
+                <li>Диаметр отверстий должен соответствовать спецификации (±0.1 мм)</li>
+                <li>Кромки отверстий должны быть без заусенцев</li>
+                <li>Маркировка должна быть четкой и читаемой</li>
+            </ul>
+        </div>
+        
+        <div style="margin-top: 30px; padding: 15px; background: #e8f4f8; border-radius: 8px; border: 1px solid #3498db;">
+            <h4 style="color: #2980b9; margin-bottom: 10px;">📝 ПРИМЕЧАНИЕ:</h4>
+            <p style="color: #2c3e50;">Проценты покрытия рассчитаны относительно эффективной зоны Ø179 мм. Область 20 мм от края диска (диаметр 219 мм) предназначена для крепления фильтра в трубе.</p>
+        </div>
+    </div>
+
+    <script>
+        // Улучшенная функция для рисования фильтров
+        function drawFilter(svgId, filterConfig) {
+            const svg = document.getElementById(svgId);
+            const size = 310;
+            const center = size / 2;
+            const scale = 1.4;
+            
+            // Очистить SVG
+            svg.innerHTML = '';
+            
+            // Создать группу для всех элементов
+            const group = document.createElementNS("http://www.w3.org/2000/svg", "g");
+            
+            // Нарисовать ВНЕШНИЙ круг (219мм) - СПЛОШНАЯ ЛИНИЯ
+            const outerCircle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+            outerCircle.setAttribute("cx", center);
+            outerCircle.setAttribute("cy", center);
+            outerCircle.setAttribute("r", 109.5 / scale);
+            outerCircle.setAttribute("fill", "none");
+            outerCircle.setAttribute("stroke", "#2c3e50"); // Темно-синий
+            outerCircle.setAttribute("stroke-width", "3");
+            outerCircle.setAttribute("stroke-linecap", "round");
+            group.appendChild(outerCircle);
+            
+            // Нарисовать ВНУТРЕННИЙ круг (179мм) - ШТРИХОВАЯ ЛИНИЯ
+            const innerCircle = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+            innerCircle.setAttribute("cx", center);
+            innerCircle.setAttribute("cy", center);
+            innerCircle.setAttribute("r", 89.5 / scale);
+            innerCircle.setAttribute("fill", "none");
+            innerCircle.setAttribute("stroke", "#e74c3c"); // Красный
+            innerCircle.setAttribute("stroke-width", "2");
+            innerCircle.setAttribute("stroke-dasharray", "5,3"); // Штриховая линия
+            group.appendChild(innerCircle);
+            
+            // Нарисовать отверстия
+            const colors = ['#3498db', '#2ecc71', '#e74c3c']; // Синий, зеленый, красный
+            
+            filterConfig.circles.forEach((ring, ringIndex) => {
+                for (let i = 0; i < ring.count; i++) {
+                    const angle = (i / ring.count) * 2 * Math.PI;
+                    const x = center + (ring.radius / scale) * Math.cos(angle);
+                    const y = center + (ring.radius / scale) * Math.sin(angle);
+                    
+                    const hole = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+                    hole.setAttribute("cx", x);
+                    hole.setAttribute("cy", y);
+                    hole.setAttribute("r", filterConfig.holeRadius / scale);
+                    hole.setAttribute("fill", colors[ringIndex % colors.length]);
+                    hole.setAttribute("fill-opacity", "0.8");
+                    hole.setAttribute("stroke", "#2c3e50");
+                    hole.setAttribute("stroke-width", "1");
+                    group.appendChild(hole);
+                }
+            });
+            
+            // Центральная точка
+            const centerPoint = document.createElementNS("http://www.w3.org/2000/svg", "circle");
+            centerPoint.setAttribute("cx", center);
+            centerPoint.setAttribute("cy", center);
+            centerPoint.setAttribute("r", 4);
+            centerPoint.setAttribute("fill", "#2c3e50");
+            centerPoint.setAttribute("stroke", "white");
+            centerPoint.setAttribute("stroke-width", "2");
+            group.appendChild(centerPoint);
+            
+            // Линии осей координат (крест)
+            const lineHorizontal = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            lineHorizontal.setAttribute("x1", center - 100 / scale);
+            lineHorizontal.setAttribute("y1", center);
+            lineHorizontal.setAttribute("x2", center + 100 / scale);
+            lineHorizontal.setAttribute("y2", center);
+            lineHorizontal.setAttribute("stroke", "#95a5a6");
+            lineHorizontal.setAttribute("stroke-width", "1");
+            lineHorizontal.setAttribute("stroke-dasharray", "3,3");
+            group.appendChild(lineHorizontal);
+            
+            const lineVertical = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            lineVertical.setAttribute("x1", center);
+            lineVertical.setAttribute("y1", center - 100 / scale);
+            lineVertical.setAttribute("x2", center);
+            lineVertical.setAttribute("y2", center + 100 / scale);
+            lineVertical.setAttribute("stroke", "#95a5a6");
+            lineVertical.setAttribute("stroke-width", "1");
+            lineVertical.setAttribute("stroke-dasharray", "3,3");
+            group.appendChild(lineVertical);
+            
+            // Подпись внешнего круга (СПЛОШНАЯ ЛИНИЯ)
+            const outerText = document.createElementNS("http://www.w3.org/2000/svg", "text");
+            outerText.setAttribute("x", center + 115 / scale);
+            outerText.setAttribute("y", center - 5);
+            outerText.setAttribute("font-size", "11");
+            outerText.setAttribute("fill", "#2c3e50");
+            outerText.setAttribute("font-weight", "bold");
+            outerText.setAttribute("text-anchor", "middle");
+            outerText.textContent = "Ø219мм";
+            group.appendChild(outerText);
+            
+            // Подпись внутреннего круга (ШТРИХОВАЯ ЛИНИЯ)
+            const innerText = document.createElementNS("http://www.w3.org/2000/svg", "text");
+            innerText.setAttribute("x", center + 95 / scale);
+            innerText.setAttribute("y", center - 20);
+            innerText.setAttribute("font-size", "11");
+            innerText.setAttribute("fill", "#e74c3c");
+            innerText.setAttribute("font-weight", "bold");
+            innerText.setAttribute("text-anchor", "middle");
+            innerText.textContent = "Ø179мм";
+            group.appendChild(innerText);
+            
+            // Добавляем группу в SVG
+            svg.appendChild(group);
+            
+            // Добавляем легенду визуализации
+            const legendGroup = document.createElementNS("http://www.w3.org/2000/svg", "g");
+            
+            // Прямоугольник для легенды
+            const legendRect = document.createElementNS("http://www.w3.org/2000/svg", "rect");
+            legendRect.setAttribute("x", 10);
+            legendRect.setAttribute("y", size - 50);
+            legendRect.setAttribute("width", 120);
+            legendRect.setAttribute("height", 40);
+            legendRect.setAttribute("fill", "rgba(255, 255, 255, 0.9)");
+            legendRect.setAttribute("stroke", "#ddd");
+            legendRect.setAttribute("stroke-width", "1");
+            legendRect.setAttribute("rx", "5");
+            legendGroup.appendChild(legendRect);
+            
+            // Линия внешнего круга в легенде
+            const legendOuterLine = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            legendOuterLine.setAttribute("x1", 20);
+            legendOuterLine.setAttribute("y1", size - 35);
+            legendOuterLine.setAttribute("x2", 40);
+            legendOuterLine.setAttribute("y2", size - 35);
+            legendOuterLine.setAttribute("stroke", "#2c3e50");
+            legendOuterLine.setAttribute("stroke-width", "2");
+            legendGroup.appendChild(legendOuterLine);
+            
+            const legendOuterText = document.createElementNS("http://www.w3.org/2000/svg", "text");
+            legendOuterText.setAttribute("x", 50);
+            legendOuterText.setAttribute("y", size - 32);
+            legendOuterText.setAttribute("font-size", "9");
+            legendOuterText.setAttribute("fill", "#2c3e50");
+            legendOuterText.textContent = "Ø219мм";
+            legendGroup.appendChild(legendOuterText);
+            
+            // Линия внутреннего круга в легенде
+            const legendInnerLine = document.createElementNS("http://www.w3.org/2000/svg", "line");
+            legendInnerLine.setAttribute("x1", 20);
+            legendInnerLine.setAttribute("y1", size - 20);
+            legendInnerLine.setAttribute("x2", 40);
+            legendInnerLine.setAttribute("y2", size - 20);
+            legendInnerLine.setAttribute("stroke", "#e74c3c");
+            legendInnerLine.setAttribute("stroke-width", "2");
+            legendInnerLine.setAttribute("stroke-dasharray", "5,3");
+            legendGroup.appendChild(legendInnerLine);
+            
+            const legendInnerText = document.createElementNS("http://www.w3.org/2000/svg", "text");
+            legendInnerText.setAttribute("x", 50);
+            legendInnerText.setAttribute("y", size - 17);
+            legendInnerText.setAttribute("font-size", "9");
+            legendInnerText.setAttribute("fill", "#e74c3c");
+            legendInnerText.textContent = "Ø179мм";
+            legendGroup.appendChild(legendInnerText);
+            
+            svg.appendChild(legendGroup);
+        }
+        
+        // Конфигурации фильтров
+        const filter1Config = {
+            holeRadius: 6, // 12мм диаметр
+            circles: [
+                { count: 8, radius: 25 },
+                { count: 14, radius: 55 }
+            ]
+        };
+        
+        const filter2Config = {
+            holeRadius: 7, // 14мм диаметр
+            circles: [
+                { count: 6, radius: 20 },
+                { count: 9, radius: 40 },
+                { count: 10, radius: 65 }
+            ]
+        };
+        
+        const filter3Config = {
+            holeRadius: 8, // 16мм диаметр
+            circles: [
+                { count: 6, radius: 25 },
+                { count: 9, radius: 50 },
+                { count: 10, radius: 75 }
+            ]
+        };
+        
+        // Нарисовать все фильтры при загрузке
+        window.onload = function() {
+            drawFilter('svg1', filter1Config);
+            drawFilter('svg2', filter2Config);
+            drawFilter('svg3', filter3Config);
+        };
+        
+        // Перерисовать при изменении размера окна
+        window.addEventListener('resize', function() {
+            setTimeout(() => {
+                drawFilter('svg1', filter1Config);
+                drawFilter('svg2', filter2Config);
+                drawFilter('svg3', filter3Config);
+            }, 100);
+        });
+    </script>
+</body>
+</html>
